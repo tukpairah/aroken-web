@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SHOP.CO — магазин одежды</title>
+  <link href="css/reset.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+  <link href="css/swiper-bundle.min.css" rel="stylesheet">
+</head>
+
+<body class="body">
+  <div class="wrapper">
+    <header class="header">
+      <div class="top-bar">
+        <div class="container top-bar__container">
+          <p class="top-bar__text">
+            <span class="top-bar__offer">Зарегистрируйтесь и получите скидку 20% на первую покупку.</span>
+            <a href="#" class="top-bar__link">Зарегистрироваться сейчас</a>
+          </p>
+          <button class="top-bar__close" type="button">
+            <img src="img/icons/close.svg" alt="Закрыть">
+          </button>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="header__inner">
+          <button class="header__burger burger-icon" type="button" aria-label="Меню">
+            <span></span>
+          </button>
+          <a href="/" class="logo header__logo">SHOP.CO</a>
+          <nav class="nav">
+            <ul class="nav__list">
+              <li class="nav__item">
+                <a href="#" class="nav__link nav__link--dropdown">
+                  Магазин
+                  <img src="img/icons/chevron-down.svg" alt="" class="nav__arrow">
+                </a>
+              </li>
+              <li class="nav__item">
+                <a href="#" class="nav__link">Скидки</a>
+              </li>
+              <li class="nav__item">
+                <a href="#new-arrivals" class="nav__link">Новые поступления</a>
+              </li>
+              <li class="nav__item">
+                <a href="#brands" class="nav__link">Бренды</a>
+              </li>
+            </ul>
+          </nav>
+          <form class="search header__search" action="#">
+            <img src="img/icons/search.svg" alt="" class="search__icon">
+            <input class="search__input" type="search" placeholder="Искать товары...">
+          </form>
+          <ul class="header__buttons">
+            <li class="header__buttons-item header__buttons-item--search">
+              <a href="#" class="header__buttons-link">
+                <img src="img/icons/search.svg" alt="Поиск">
+              </a>
+            </li>
+            <li class="header__buttons-item">
+              <a href="#" class="header__buttons-link header__cart">
+                <img src="img/icons/cart.svg" alt="Корзина">
+              </a>
+            </li>
+            <li class="header__buttons-item">
+              <a href="#" class="header__buttons-link">
+                <img src="img/icons/profile.svg" alt="Профиль">
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <main class="main">
+      <section class="hero">
+        <picture class="hero__picture">
+          <source media="(max-width: 768px)" srcset="img/content/hero-mobile.jpg">
+          <img src="img/content/hero.jpg" alt="Парень и девушка в джинсовых куртках" class="hero__image">
+        </picture>
+        <!-- <img src="img/decor/sparkle.svg" alt="" class="hero__sparkle hero__sparkle--big"> -->
+        <img src="img/decor/sparkle.svg" alt="" class="hero__sparkle hero__sparkle--small">
+
+        <div class="container hero__container">
+          <div class="hero__content">
+            <h1 class="title hero__title">Найди одежду, которая выразит твой стиль</h1>
+            <p class="hero__text">
+              Просмотрите наш набор тщательно сделанной одежды, созданный чтобы подчеркнуть ваш индивидуальный
+              стиль.
+            </p>
+            <a href="#new-arrivals" class="button hero__button">Купить сейчас</a>
+            <ul class="hero__stats">
+              <li class="hero__stat">
+                <span class="hero__stat-value">200+</span>
+                <span class="hero__stat-name">Всемирных брендов</span>
+              </li>
+              <li class="hero__stat">
+                <span class="hero__stat-value">2,000+</span>
+                <span class="hero__stat-name">Качественных товаров</span>
+              </li>
+              <li class="hero__stat">
+                <span class="hero__stat-value">30,000+</span>
+                <span class="hero__stat-name">Счастливых клиентов</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="brands" id="brands">
+        <div class="container">
+          <ul class="brands__list">
+            <li class="brands__item">
+              <img src="img/brands/versace.svg" alt="Versace" class="brands__logo">
+            </li>
+            <li class="brands__item">
+              <img src="img/brands/zara.svg" alt="Zara" class="brands__logo">
+            </li>
+            <li class="brands__item">
+              <img src="img/brands/gucci.svg" alt="Gucci" class="brands__logo">
+            </li>
+            <li class="brands__item">
+              <img src="img/brands/prada.svg" alt="Prada" class="brands__logo">
+            </li>
+            <li class="brands__item">
+              <img src="img/brands/calvin-klein.svg" alt="Calvin Klein" class="brands__logo">
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="products" id="new-arrivals">
+        <div class="container">
+          <h2 class="title title--center products__title">Новые поступления</h2>
+          <ul class="products__list">
+            <li class="product">
+              <a href="#" class="product__link">
+                <span class="product__image">
+                  <img src="img/content/product-1.jpg" alt="Футболка с лентой">
+                </span>
+                <span class="product__name">Футболка с лентой</span>
+                <span class="rating product__rating">
+                  <span class="rating__stars">
+                    <img src="img/icons/star.svg" alt="">
+                    <img src="img/icons/star.svg" alt="">
+                    <img src="img/icons/star.svg" alt="">
+                    <img src="img/icons/star.svg" alt="">
+                    <img src="img/icons/star-half.svg" alt="">
+                  </span>
+                  <span class="rating__value">4.5/<span class="rating__max">5</span></span>
+                </span>
+                <span class="price">
+                  <span class="price__current">₽5000</span>
+                </span>
+              </a>
+            </li>
+            <li class="product">
+              <a href="#" class="product__link">
+                <span class="product__image">
+                  <img src="img/content/product-2.jpg" alt="Узкие джинсы">
+                </span>
+                <span class="product__name">Узкие джинсы</span>
+                <span class="rating product__rating">
+                  <span class="rating__stars">
+                    <img src="img/icons/star.svg" alt="">
+                    <img src="img/icons/star.svg" alt="">
+                    <img src="img/icons/star.svg" alt="">
+                    <img src="img/icons/star-half.svg" alt="">
+                  </span>
+                  <span class="rating__value">3.5/<span class="rating__max">5</span></span>
+                </span>
+                <span class="price">
+                  <span class="price__current">₽5000</span>
+                  <s class="price__old">₽6000</s>
+                  <span class="price__discount">-20%</span>
+                </span>
+              </a>
+            </li>
+            <li class="product">
+              <a href="#" class="product__link">
+                <span class="product__image">
+                  <img src="img/content/product-3.jpg" alt="Клетчатая рубашка">
+                </span>
+                <span class="product__name">Клетчатая рубашка</span>
+                <span class="rating product__rating">
+                  <span class="rating__stars">
+                    <img src="img/icons/star.svg" alt="">
+                    <img src="img/icons/star.svg" alt="">
+                    <img src="img/icons/star.svg" alt="">
+                    <img src="img/icons/star.svg" alt="">
+                    <img src="img/icons/star-half.svg" alt="">
+                  </span>
+                  <span class="rating__value">4.5/<span class="rating__max">5</span></span>
+                </span>
+                <span class="price">
+                  <span class="price__current">₽7000</span>
+                </span>
+              </a>
+            </li>
+            <li class="product">
+              <a href="#" class="product__link">
+                <span class="product__image">
+                  <img src="img/content/product-4.jpg" alt="Футболка с полосами">
+                </span>
+                <span class="product__name">Футболка с полосами</span>
+                <span class="rating product__rating">
+                  <span class="rating__stars">
+                    <img src="img/icons/star.svg" alt="">
+                    <img src="img/icons/star.svg" alt="">
+                    <img src="img/icons/star.svg" alt="">
+                    <img src="img/icons/star.svg" alt="">
+                    <img src="img/icons/star-half.svg" alt="">
+                  </span>
+                  <span class="rating__value">4.5/<span class="rating__max">5</span></span>
+                </span>
+                <span class="price">
+                  <span class="price__current">₽6000</span>
+                  <s class="price__old">₽8000</s>
+                  <span class="price__discount">-30%</span>
+                </span>
+              </a>
+            </li>
+          </ul>
+          <a href="#" class="button button--outline products__button">Посмотреть всё</a>
+        </div>
+      </section>
+
+      <section class="products products--top" id="top-selling">
+        <div class="container">
+          <h2 class="title title--center products__title">Лидеры продаж</h2>
+          <ul class="products__list">
+            <li class="product">
+              <a href="#" class="product__link">
+                <span class="product__image">
+                  <img src="img/content/product-5.jpg" alt="Рубашка в полоску">
+                </span>
+                <span class="product__name">Рубашка в полоску</span>
+                <span class="rating product__rating">
+                  <span class="rating__stars">
+                    <img src="img/icons/star.svg" alt="">
+                    <img src="img/icons/star.svg" alt="">
+                    <img src="img/icons/star.svg" alt="">
+                    <img src="img/icons/star.svg" alt="">
+                    <img src="img/icons/star.svg" alt="">
+                  </span>
+                  <span class="rating__value">5.0/<span class="rating__max">5</span></span>
+                </span>
+                <span class="price">
+                  <span class="price__current">₽5000</span>
+                  <s class="price__old">₽6000</s>
+                  <span class="price__discount">-20%</span>
+                </span>
+              </a>
+            </li>
+            <li class="product">
+              <a href="#" class="product__link">
+                <span class="product__image">
+                  <img src="img/content/product-6.jpg" alt="Футболка Courage">
+                </span>
+                <span class="product__name">Футболка «Courage»</span>
+                <span class="rating product__rating">
+                  <span class="rating__stars">
+                    <img src="img/icons/star.svg" alt="">
+                    <img src="img/icons/star.svg" alt="">
+                    <img src="img/icons/star.svg" alt="">
+                    <img src="img/icons/star.svg" alt="">
+                  </span>
+                  <span class="rating__value">4.0/<span class="rating__max">5</span></span>
+                </span>
+                <span class="price">
+                  <span class="price__current">₽5000</span>
+                </span>
+              </a>
+            </li>
+            <li class="product">
+              <a href="#" class="product__link">
+                <span class="product__image">
+                  <img src="img/content/product-7.jpg" alt="Свободные бермуды">
+                </span>
+                <span class="product__name">Свободные бермуды</span>
+                <span class="rating product__rating">
+                  <span class="rating__stars">
+                    <img src="img/icons/star.svg" alt="">
+                    <img src="img/icons/star.svg" alt="">
+                    <img src="img/icons/star.svg" alt="">
+                  </span>
+                  <span class="rating__value">3.0/<span class="rating__max">5</span></span>
+                </span>
+                <span class="price">
+                  <span class="price__current">₽4000</span>
+                </span>
+              </a>
+            </li>
+            <li class="product">
+              <a href="#" class="product__link">
+                <span class="product__image">
+                  <img src="img/content/product-8.jpg" alt="Потертые узкие джинсы">
+                </span>
+                <span class="product__name">Потертые узкие джинсы</span>
+                <span class="rating product__rating">
+                  <span class="rating__stars">
+                    <img src="img/icons/star.svg" alt="">
+                    <img src="img/icons/star.svg" alt="">
+                    <img src="img/icons/star.svg" alt="">
+                    <img src="img/icons/star.svg" alt="">
+                    <img src="img/icons/star-half.svg" alt="">
+                  </span>
+                  <span class="rating__value">4.5/<span class="rating__max">5</span></span>
+                </span>
+                <span class="price">
+                  <span class="price__current">₽7000</span>
+                </span>
+              </a>
+            </li>
+          </ul>
+          <a href="#" class="button button--outline products__button">Посмотреть всё</a>
+        </div>
+      </section>
+
+      <section class="styles">
+        <div class="container">
+          <div class="styles__inner">
+            <h2 class="title title--center styles__title">Выбери свой стиль</h2>
+            <ul class="styles__list">
+              <li class="styles__item">
+                <a href="#" class="styles__link">
+                  <img src="img/content/style-casual.jpg" alt="" class="styles__image">
+                  <span class="styles__name">Свободный</span>
+                </a>
+              </li>
+              <li class="styles__item styles__item--wide">
+                <a href="#" class="styles__link">
+                  <img src="img/content/style-formal.jpg" alt="" class="styles__image">
+                  <span class="styles__name">Формальный</span>
+                </a>
+              </li>
+              <li class="styles__item styles__item--wide">
+                <a href="#" class="styles__link">
+                  <img src="img/content/style-party.jpg" alt="" class="styles__image">
+                  <span class="styles__name">Вечерний</span>
+                </a>
+              </li>
+              <li class="styles__item">
+                <a href="#" class="styles__link">
+                  <img src="img/content/style-gym.jpg" alt="" class="styles__image">
+                  <span class="styles__name">Спорт</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="reviews">
+        <div class="container">
+          <div class="reviews__head">
+            <h2 class="title reviews__title">Что о нас говорят</h2>
+            <div class="reviews__arrows">
+              <button class="reviews__arrow reviews__arrow--prev" type="button">
+                <img src="img/icons/arrow-left.svg" alt="Назад">
+              </button>
+              <button class="reviews__arrow reviews__arrow--next" type="button">
+                <img src="img/icons/arrow-right.svg" alt="Вперёд">
+              </button>
+            </div>
+          </div>
+          <div class="swiper reviews__slider">
+            <ul class="swiper-wrapper reviews__list">
+              <li class="swiper-slide review">
+                <span class="rating__stars review__stars">
+                  <img src="img/icons/star.svg" alt="">
+                  <img src="img/icons/star.svg" alt="">
+                  <img src="img/icons/star.svg" alt="">
+                  <img src="img/icons/star.svg" alt="">
+                  <img src="img/icons/star.svg" alt="">
+                </span>
+                <p class="review__author">
+                  Всеволод И.
+                  <img src="img/icons/verified.svg" alt="Проверенный покупатель">
+                </p>
+                <p class="review__text">
+                  «Я поражён качеством и стилем одежды, которую получил от Shop.co. От повседневной одежды до
+                  элегантных платьев — каждая вещь, которую я купил, превзошла мои ожидания.»
+                </p>
+              </li>
+              <li class="swiper-slide review">
+                <span class="rating__stars review__stars">
+                  <img src="img/icons/star.svg" alt="">
+                  <img src="img/icons/star.svg" alt="">
+                  <img src="img/icons/star.svg" alt="">
+                  <img src="img/icons/star.svg" alt="">
+                  <img src="img/icons/star.svg" alt="">
+                </span>
+                <p class="review__author">
+                  Виталий У.
+                  <img src="img/icons/verified.svg" alt="Проверенный покупатель">
+                </p>
+                <p class="review__text">
+                  «Я в восторге от качества и стиля одежды, которую получил от Shop.co. От повседневных вещей до
+                  элегантных платьев — каждая покупка превзошла мои ожидания.»
+                </p>
+              </li>
+              <li class="swiper-slide review">
+                <span class="rating__stars review__stars">
+                  <img src="img/icons/star.svg" alt="">
+                  <img src="img/icons/star.svg" alt="">
+                  <img src="img/icons/star.svg" alt="">
+                  <img src="img/icons/star.svg" alt="">
+                  <img src="img/icons/star.svg" alt="">
+                </span>
+                <p class="review__author">
+                  Даниил В.
+                  <img src="img/icons/verified.svg" alt="Проверенный покупатель">
+                </p>
+                <p class="review__text">
+                  «Раньше было трудно найти одежду под мой стиль, пока я не открыл Shop.co. Их ассортимент
+                  впечатляет и подходит для разных вкусов и случаев.»
+                </p>
+              </li>
+              <li class="swiper-slide review">
+                <span class="rating__stars review__stars">
+                  <img src="img/icons/star.svg" alt="">
+                  <img src="img/icons/star.svg" alt="">
+                  <img src="img/icons/star.svg" alt="">
+                  <img src="img/icons/star.svg" alt="">
+                  <img src="img/icons/star.svg" alt="">
+                </span>
+                <p class="review__author">
+                  Альберт Б.
+                  <img src="img/icons/verified.svg" alt="Проверенный покупатель">
+                </p>
+                <p class="review__text">
+                  «Я всегда ищу уникальные модные вещи и был рад открыть для себя Shop.co. Их выбор одежды очень
+                  разнообразен и полностью соответствует последним модным трендам.»
+                </p>
+              </li>
+              <li class="swiper-slide review">
+                <span class="rating__stars review__stars">
+                  <img src="img/icons/star.svg" alt="">
+                  <img src="img/icons/star.svg" alt="">
+                  <img src="img/icons/star.svg" alt="">
+                  <img src="img/icons/star.svg" alt="">
+                  <img src="img/icons/star.svg" alt="">
+                </span>
+                <p class="review__author">
+                  Матвей К.
+                  <img src="img/icons/verified.svg" alt="Проверенный покупатель">
+                </p>
+                <p class="review__text">
+                  «Я всегда ищу уникальные модные вещи и рад, что открыл Shop.co. Их ассортимент одежды
+                  разнообразен и полностью соответствует последним модным тенденциям.»
+                </p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="newsletter">
+          <h2 class="title newsletter__title">Будьте в курсе всех последних новостей</h2>
+          <form class="newsletter__form" action="#">
+            <label class="newsletter__field">
+              <img src="img/icons/mail.svg" alt="" class="newsletter__icon">
+              <input class="newsletter__input" type="email" placeholder="Ваша почта">
+            </label>
+            <button class="newsletter__button" type="submit">Подписаться на рассылку</button>
+          </form>
+        </div>
+
+        <div class="footer__columns">
+          <div class="footer__about">
+            <a href="/" class="logo footer__logo">SHOP.CO</a>
+            <p class="footer__text">
+              У нас есть одежда, что подходит вашему стилю и которой можно гордиться. Для женщин и мужчин.
+            </p>
+            <ul class="footer__socials">
+              <li>
+                <a href="#" class="footer__social">
+                  <img src="img/icons/twitter.svg" alt="Twitter">
+                </a>
+              </li>
+              <li>
+                <a href="#" class="footer__social">
+                  <img src="img/icons/facebook.svg" alt="Facebook">
+                </a>
+              </li>
+              <li>
+                <a href="#" class="footer__social">
+                  <img src="img/icons/instagram.svg" alt="Instagram">
+                </a>
+              </li>
+              <li>
+                <a href="#" class="footer__social">
+                  <img src="img/icons/github.svg" alt="GitHub">
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <nav class="footer__menu">
+            <h3 class="footer__title">Компания</h3>
+            <ul class="footer__list">
+              <li><a href="#" class="footer__link">О нас</a></li>
+              <li><a href="#" class="footer__link">Функции</a></li>
+              <li><a href="#" class="footer__link">Работы</a></li>
+              <li><a href="#" class="footer__link">Карьера</a></li>
+            </ul>
+          </nav>
+          <nav class="footer__menu">
+            <h3 class="footer__title">Помощь</h3>
+            <ul class="footer__list">
+              <li><a href="#" class="footer__link">Поддержка</a></li>
+              <li><a href="#" class="footer__link">Доставка</a></li>
+              <li><a href="#" class="footer__link">Условия</a></li>
+              <li><a href="#" class="footer__link">Политика</a></li>
+            </ul>
+          </nav>
+          <nav class="footer__menu">
+            <h3 class="footer__title">Вопросы</h3>
+            <ul class="footer__list">
+              <li><a href="#" class="footer__link">Аккаунт</a></li>
+              <li><a href="#" class="footer__link">О доставке</a></li>
+              <li><a href="#" class="footer__link">Заказы</a></li>
+              <li><a href="#" class="footer__link">Платежи</a></li>
+            </ul>
+          </nav>
+          <nav class="footer__menu">
+            <h3 class="footer__title">Ресурсы</h3>
+            <ul class="footer__list">
+              <li><a href="#" class="footer__link">Бесплатные книги</a></li>
+              <li><a href="#" class="footer__link">Уроки</a></li>
+              <li><a href="#" class="footer__link">Блог</a></li>
+              <li><a href="#" class="footer__link">Плейлист на YouTube</a></li>
+            </ul>
+          </nav>
+        </div>
+
+        <div class="footer__bottom">
+          <p class="footer__copyright">Shop.co © 2000-2023, Все права защищены</p>
+          <ul class="footer__payments">
+            <li class="footer__payment">
+              <img src="img/icons/visa.svg" alt="Visa">
+            </li>
+            <li class="footer__payment">
+              <img src="img/icons/mastercard.svg" alt="Mastercard">
+            </li>
+            <li class="footer__payment">
+              <img src="img/icons/paypal.svg" alt="PayPal">
+            </li>
+            <li class="footer__payment">
+              <img src="img/icons/apple-pay.svg" alt="Apple Pay">
+            </li>
+            <li class="footer__payment">
+              <img src="img/icons/google-pay.svg" alt="Google Pay">
+            </li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+
+    <div class="modal">
+      <div class="modal__window">
+        <button class="modal__cancel" type="button" aria-label="Закрыть">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="0.75" y="0.75" width="22.5" height="22.5" rx="11.25" stroke="#000000" stroke-opacity="0.2"
+              stroke-width="1.5" />
+            <path d="M6.75781 17.2433L12.0008 12.0003L17.2438 17.2433M17.2438 6.75732L11.9998 12.0003L6.75781 6.75732"
+              stroke="#000000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+        <h3 class="title modal__title">Корзина</h3>
+        <p class="modal__text">Ваша корзина пока пуста</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/swiper-bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>

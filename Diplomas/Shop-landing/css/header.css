@@ -1,0 +1,274 @@
+/* =============== Верхняя полоса =============== */
+
+.top-bar {
+  background: var(--color-black);
+  color: var(--color-white);
+}
+
+.top-bar__container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 38px;
+}
+
+.top-bar__text {
+  font-size: 14px;
+  text-align: center;
+}
+
+.top-bar__link {
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.top-bar--hidden {
+  display: none;
+}
+
+.top-bar__close {
+  position: absolute;
+  top: 50%;
+  right: 15px;
+  display: flex;
+  background: none;
+  transform: translateY(-50%);
+}
+
+.top-bar__close img {
+  width: 20px;
+  height: 20px;
+}
+
+/* =============== Шапка =============== */
+
+.header__inner {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  padding: 24px 0;
+}
+
+.burger-icon {
+  display: none;
+  justify-content: center;
+  align-items: center;
+  width: 24px;
+  height: 24px;
+  background: none;
+}
+
+.burger-icon span::before,
+.burger-icon span::after,
+.burger-icon span {
+  display: block;
+  width: 20px;
+  height: 2px;
+  background: var(--color-black);
+  border-radius: 100px;
+  transition: var(--transition);
+}
+
+.burger-icon span {
+  position: relative;
+}
+
+.burger-icon span::before,
+.burger-icon span::after {
+  content: '';
+  position: absolute;
+  transition: var(--transition);
+}
+
+.burger-icon span::before {
+  top: -7px;
+}
+
+.burger-icon span::after {
+  bottom: -7px;
+}
+
+.body--opened-menu .burger-icon span::before {
+  top: 0px;
+  rotate: 45deg;
+}
+
+.body--opened-menu .burger-icon span::after {
+  bottom: 0px;
+  rotate: -45deg;
+}
+
+.body--opened-menu .burger-icon span {
+  background: transparent;
+}
+
+.header__logo {
+  flex-shrink: 0;
+  margin-top: -4px;
+}
+
+.nav__list {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.nav__link {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  white-space: nowrap;
+  transition: var(--transition);
+}
+
+.nav__link:hover {
+  color: var(--color-text);
+}
+
+.nav__arrow {
+  width: 16px;
+  height: 16px;
+}
+
+.search {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-grow: 1;
+  padding: 12px 16px;
+  border-radius: var(--radius-pill);
+  background: var(--color-grey);
+}
+
+.search__icon {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+}
+
+.search__input {
+  width: 100%;
+  font-family: inherit;
+  font-size: 16px;
+  background: transparent;
+}
+
+.search__input::placeholder {
+  color: rgba(0, 0, 0, 0.4);
+}
+
+.header__buttons {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.header__buttons-item--search {
+  display: none;
+}
+
+.header__buttons-link {
+  display: flex;
+}
+
+.header__buttons-link img {
+  width: 24px;
+  height: 24px;
+}
+
+/* =============== Hero =============== */
+
+.hero {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 663px;
+  background: #f2f0f1;
+}
+
+.hero__picture {
+  position: absolute;
+  inset: 0;
+}
+
+.hero__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: right center;
+}
+
+.hero__sparkle {
+  position: absolute;
+  z-index: 1;
+}
+
+.hero__sparkle--big {
+  top: 86px;
+  right: max(15px, calc(50% - 535px));
+  width: 104px;
+}
+
+.hero__sparkle--small {
+  top: 297px;
+  left: calc(50% + 30px);
+  width: 56px;
+}
+
+.hero__container {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+}
+
+.hero__content {
+  max-width: 600px;
+  padding: 103px 0 116px;
+}
+
+.hero__title {
+  max-width: 577px;
+  font-size: 46px;
+  line-height: 1.14;
+}
+
+.hero__text {
+  max-width: 551px;
+  margin-top: 34px;
+  line-height: 22px;
+  color: var(--color-text);
+}
+
+.hero__button {
+  margin-top: 32px;
+}
+
+.hero__stats {
+  display: flex;
+  margin-top: 48px;
+}
+
+.hero__stat {
+  display: flex;
+  flex-direction: column;
+  white-space: nowrap;
+}
+
+.hero__stat + .hero__stat {
+  margin-left: 32px;
+  padding-left: 32px;
+  border-left: 1px solid var(--color-line);
+}
+
+.hero__stat-value {
+  font-weight: 700;
+  font-size: 40px;
+}
+
+.hero__stat-name {
+  margin-top: -2px;
+  line-height: 22px;
+  color: var(--color-text);
+}
